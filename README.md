@@ -3,6 +3,8 @@
 
 Šis repozitorijs satur komandu rindas un daļu no ievades datiem mana kursa darba gaitas un rezultātu reproducēšanai. Tā kā daļa no datiem ir sensitīvi, piemēram, precīzas katras sugas putnu novērojumu atrašanās vietas, vai ierobežotas pieejamības, piemēram, zemes seguma/lietojuma veids (LULC) šajā izšķirtspējā, tie nav šeit ievietoti. Toties repozitorijs satur visas darbā izmantotās komandu rindas un to rezultātā radītos produktus.
 
+> **Labojums (2026-12-30).** Kursa darba 2. tabulā ir nepareizas kopsummas: pareizi ir 217 443 novērojumi (nevis 219 443), no tiem 152 492 ligzdošanas novērojumi (nevis 150 492), tāpēc nedaudz neprecīzi ir arī tabulas procenti. Rindu vērtības un šī repozitorija komandu rindas ir nemainīgas. Labota raksta versija angļu valodā: [A review of the potential of passive acoustic monitoring to improve information on bird populations in Latvia](https://www.researchgate.net/publication/420013497_A_review_of_the_potential_of_passive_acoustic_monitoring_to_improve_information_on_bird_populations_in_Latvia).
+
 ## Repozitorija saturs
 
 ### R skripti
